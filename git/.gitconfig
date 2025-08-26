@@ -1,0 +1,36 @@
+[user]
+	name = YOUR NAME
+	email = your@email.com
+
+[core]
+	editor = code --wait
+
+[includeIf "gitdir:~/work/"]
+	path = ~/.gitconfig-work
+
+[commit]
+	gpgsign = false
+
+[merge]
+	tool = vscode
+	conflictstyle = zdiff3
+
+[diff]
+	colorMoved = default
+
+[delta]
+  navigate = true
+
+[alias]
+	co = checkout
+	br = branch
+	cm = commit
+	st = status
+	last = log -1 HEAD
+	graph = log --graph --decorate --oneline --all
+
+[init]
+	defaultBranch = main
+
+[pull]
+	rebase = false
